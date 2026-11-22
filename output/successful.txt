@@ -589,7 +589,7 @@ Elevator Action™ -Returns- S-Tribute		2022-11-30
 SUPER BOMBERMAN R 2		2023-09-13
 Sociable Soccer 24		2023-11-16
 Backfirewall_		2023-01-30
-Barkour		2026-12-31
+Barkour		2027-03-31
 #BLUD		2024-06-18
 Phantom Spark		2024-08-15
 Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars		2025-03-06
@@ -711,6 +711,7 @@ Neverway		2027-12-31
 A Corgi's Cozy Hike		2025-08-30
 StormEdge		2024-09-13
 Deep Rock Galactic: Survivor		2025-09-17
+Spirit Crossing		2026-11-16
 BLIGHTWRECK		2027-12-31
 Ra Ra BOOM		2025-08-12
 Moonlighter 2: The Endless Vault		2026-09-02
@@ -727,6 +728,7 @@ Beyond the Ice Palace 2		2025-03-10
 Angeline Era		2025-12-08
 Kid Chaos		2023-05-02
 Crypt Custodian		2024-08-27
+Australia Did It: End-of-the-World Railway Defense Business		2026-11-17
 SteamWorld Heist II		2024-08-08
 Capcom Fighting Collection 2		2025-05-16
 Dungeons & Degenerate Gamblers		2024-08-08
@@ -776,7 +778,6 @@ KINGDOM HEARTS III + Re Mind (DLC)		2024-06-13
 Soul Drifter		2024-10-10
 Astral Throne		2025-02-07
 Castaway		2024-08-16
-500 CALIBER CONTRACTZ		2026-12-31
 Woodo		2026-09-16
 Pixel Washer		2026-10-15
 Pinball Spire		2024-10-02
@@ -931,7 +932,7 @@ BAIONLENJA		2025-05-20
 Normal Golf Game		2026-09-21
 BENBOWARS		2026-12-31
 Allumeria		2026-08-28
-Frostrail		2026-12-31
+Frostrail		2027-12-31
 Clawsome		2027-12-31
 Merge Maestro		2025-06-19
  STICKER/BALL		2026-05-04
@@ -946,7 +947,6 @@ Crashout Crew		2026-05-28
 Vampire's Best Friend		2025-10-06
 Word Play		2025-07-14
 Brush Burial: Gutter World		2025-11-19
-Object Impermanence		2026-12-31
 Earthion		2025-07-31
 ARTIUS: Pure Imagination		2027-12-31
 Cool Game Pack		2026-07-10
@@ -1002,6 +1002,7 @@ STAR WARS: Galactic Racer™		2026-10-06
 Golden Retriever Simple Life		2027-02-28
 Slayblade		2026-08-20
 Uktena 64 - Ultimate		2025-11-24
+Oh!Ware		2026-09-24
 Marble's Marbles		2026-01-07
 ORPHEUS: TO HELL AND BACK		2026-07-12
 PANLINE		2027-12-31
@@ -1020,12 +1021,12 @@ Hypnagogia 壊れた夢 Broken Dreams		2027-03-31
 veadotube		2026-12-04
 walk		2026-07-18
 HYPERDROP: A Pachinko Roguelite		2027-12-31
-PATIENCE IS A VIRTUE		2026-12-07
+PATIENCE IS A VIRTUE		2026-12-31
 Mym's Sword		2026-12-31
 JOHN GLEEP		2026-11-11
 PITH		2026-11-06
 MEATBALL THE MITE		2027-03-31
 Selkie's Salvage&Co.		2026-10-27
-just volleyball		2026-11-30
+just volleyball		2026-11-16
 Hypnagogia 催眠術		2027-03-31
 Trillionaire Mercenaries of 21XX		2027-11-09
