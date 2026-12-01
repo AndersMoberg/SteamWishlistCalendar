@@ -404,7 +404,7 @@ Raccoon Roller		2024-10-22
 Beasts of Maravilla Island		2021-06-12
 Viewfinder		2023-07-18
 Fech The Ferret		2022-09-21
-Sondro Gomez: A Sunova Story		2026-12-31
+Sondro Gomez: A Sunova Story		2027-12-31
 The Séance of Blake Manor		2025-10-27
 Crashlands 2		2025-04-10
 9 Years of Shadows		2023-03-27
@@ -965,7 +965,7 @@ Abelina		2027-03-31
 s.p.l.i.t		2025-07-24
 The New Flesh		2025-06-02
 Penguin Colony		2026-10-16
-FriendOS		2027-03-31
+FriendOS		2027-12-31
 Q-UP		2025-11-05
 Annalynn MD		2027-06-30
 Virtue and a Sledgehammer		2026-10-27
@@ -998,7 +998,7 @@ Factory 95		2026-04-22
 Attack of the Astrals		2026-11-26
 Paradoxical		2027-06-30
 STAR WARS: Galactic Racer™		2026-10-06
-Golden Retriever Simple Life		2027-02-28
+Golden Retriever Simple Life		2027-02-03
 Slayblade		2026-08-20
 Uktena 64 - Ultimate		2025-11-24
 Oh!Ware		2026-09-24
@@ -1028,4 +1028,5 @@ MEATBALL THE MITE		2027-03-31
 Selkie's Salvage&Co.		2026-10-27
 just volleyball		2026-11-16
 Hypnagogia 催眠術		2027-03-31
+Railcannon Jasper		2027-01-15
 Trillionaire Mercenaries of 21XX		2027-11-09
