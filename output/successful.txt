@@ -533,7 +533,7 @@ Wizordum		2025-04-29
 Abyssus		2025-08-12
 Hamster on Rails		2023-10-26
 Raster Prime [REMIX]		2021-09-13
-Demi and the Fractured Dream		2027-02-28
+Demi and the Fractured Dream		2027-02-11
 NeverAwake		2022-09-28
 A Sister's Journey		2026-10-20
 Killing Time: Resurrected		2024-10-18
@@ -683,6 +683,7 @@ Holstin		2027-12-31
 Llamasoft: The Jeff Minter Story		2024-03-13
 Tiny Terry's Turbo Trip		2024-05-30
 BABBDI		2022-12-22
+B.C. Piezophile		2027-02-18
 Lovux		2023-07-07
 Tangy TD		2026-03-09
 Kulebra and the Souls of Limbo: Closure Edition		2025-05-16
@@ -838,6 +839,7 @@ Let's Minesweeper		2024-07-24
 NBA THE RUN		2026-06-09
 Desvelado		2024-08-14
 GRUEL		2025-03-05
+Gunny Ascend		2027-02-11
 Nitronauts		2025-04-04
 Platypus Reclayed		2025-09-18
 Extinction Rifts		2025-09-18
@@ -884,7 +886,7 @@ Avante! Atlantis		2027-12-31
 No, I'm not a Human		2025-09-15
 Tetris® Forever		2024-11-12
 MINOS		2026-04-09
-Space Cat Forever		2026-12-18
+Space Cat Forever		2026-12-31
 GEX Trilogy		2025-06-16
 City of None		2027-12-31
 White Knuckle		2025-04-17
@@ -933,7 +935,7 @@ BAIONLENJA		2025-05-20
 Normal Golf Game		2026-09-21
 Allumeria		2026-08-28
 Frostrail		2027-01-21
-Clawsome		2027-12-31
+Clawsome		2027-03-31
 Merge Maestro		2025-06-19
  STICKER/BALL		2026-05-04
 Metal Garden		2025-03-21
@@ -1006,6 +1008,7 @@ Uktena 64 - Ultimate		2025-11-24
 Oh!Ware		2026-09-24
 Marble's Marbles		2026-01-07
 ORPHEUS: TO HELL AND BACK		2026-07-12
+Chuzzle 2		2026-12-12
 PANLINE		2027-12-31
 Droste Detective		2026-12-31
 Ultrapool		2026-08-24
@@ -1018,17 +1021,18 @@ FISH		2026-06-22
 EMPULSE		2026-06-24
 Iron Bramble		2027-12-31
 Rift Wizard 3		2026-06-23
-Hypnagogia 壊れた夢 Broken Dreams		2027-03-31
+Hypnagogia 壊れた夢 Broken Dreams		2027-06-30
 veadotube		2026-12-04
 walk		2026-07-18
 HYPERDROP: A Pachinko Roguelite		2027-12-31
 PATIENCE IS A VIRTUE		2026-12-07
-Mym's Sword		2026-12-31
+Mym's Sword		2027-12-31
 JOHN GLEEP		2026-11-11
 PITH		2026-11-06
 MEATBALL THE MITE		2027-03-31
 Selkie's Salvage&Co.		2026-10-27
 just volleyball		2026-11-16
+Maybe... I'll go to the beach		2026-12-14
 Hypnagogia 催眠術		2027-03-31
 Railcannon Jasper		2027-01-11
 Trillionaire Mercenaries of 21XX		2027-11-09
