@@ -857,7 +857,7 @@ Shotgun Cop Man		2025-05-01
 Bub-O Burst		2024-11-18
 BAKERU		2024-09-03
 HOLE		2024-11-28
-PRISON OF HUSKS		2027-01-27
+PRISON OF HUSKS		2027-12-31
 Squirreled Away		2025-03-28
 Hypogea		2025-11-09
 Puck		2025-01-04
@@ -953,6 +953,7 @@ Earthion		2025-07-31
 ARTIUS: Pure Imagination		2027-12-31
 Cool Game Pack		2026-07-10
 Horsey Game		2026-02-18
+Outpour		2027-12-31
 Cloudbreaker		2026-09-15
 Pro Jank Footy		2026-08-12
 April Grove		2025-06-23
@@ -963,7 +964,7 @@ Derelict Star		2026-04-02
 Stray Children		2025-10-30
 Marsupilami 2 - Salsa Palombia		2026-09-03
 Pelikeeper: A TD Adventure		2026-11-12
-Abelina		2027-03-31
+Abelina		2027-06-30
 s.p.l.i.t		2025-07-24
 The New Flesh		2025-06-02
 Penguin Colony		2026-10-16
