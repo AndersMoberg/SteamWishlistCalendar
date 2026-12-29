@@ -886,7 +886,6 @@ Avante! Atlantis		2027-12-31
 No, I'm not a Human		2025-09-15
 Tetris® Forever		2024-11-12
 MINOS		2026-04-09
-Space Cat Forever		2026-12-31
 GEX Trilogy		2025-06-16
 City of None		2027-12-31
 White Knuckle		2025-04-17
@@ -894,7 +893,7 @@ Neongarten		2025-04-22
 Anthology Of The Killer		2024-10-08
 TANUKI: Pon's Summer		2026-11-10
 The Trolley Solution		2025-09-12
-Stip		2027-01-20
+Stip		2027-02-08
 Teenage Mutant Ninja Turtles: Tactical Takedown		2025-05-22
 Egg Squeeze		2024-10-01
 Rhell: Warped Worlds & Troubled Times		2026-03-12
@@ -1011,7 +1010,6 @@ Marble's Marbles		2026-01-07
 ORPHEUS: TO HELL AND BACK		2026-07-12
 Chuzzle 2		2026-12-12
 PANLINE		2027-12-31
-Droste Detective		2026-12-31
 Ultrapool		2026-08-24
 GemCraft - Legacy Collection		2026-10-21
 Castlevania: Belmont's Curse		2026-10-15
